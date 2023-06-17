@@ -17,8 +17,8 @@ table DM:
 * id (primary key)
 * latest_cluster (foreign key)
 
-table cluster \n
-    //clusters follow a double linked list logic. the client stores the cluster id and sends it to the server when requesting new messages
+table cluster  
+    //clusters follow a double linked list logic. the client stores the cluster id and sends it to the server when requesting new messages  
     //they are used to group messages into managable and sortable chunks. maybe not needed if there's a nicer way but idk enough postgres yet. can be changed
 * id (primary key)
 * next_cluster (foreign key)
