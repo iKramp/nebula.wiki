@@ -11,13 +11,14 @@ table user:
 * id (primary key)
 * profile photo
 * name (unique)
-* DMs (foreign keys)
 * more in the future
 
 table channel: 
 * id (primary key)
-* latest_cluster (foreign key)
-* date last_message
+* user_1_id (foreign key)
+* user_2_id (foreign key)
 
 
 index message(channel_id)
+index channel(user_1_id)
+index channel(user_2_id)
