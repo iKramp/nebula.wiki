@@ -19,6 +19,6 @@ table channel:
 * user_2_id (foreign key)
 
 
-index message(channel_id)
-index channel(user_1_id)
-index channel(user_2_id)
+index message(channel_id)  
+index channel(user_1_id)  
+index channel(user_2_id)  
